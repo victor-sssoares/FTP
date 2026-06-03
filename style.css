@@ -1,0 +1,60 @@
+body{
+    background-color:rgb(255, 255, 255);
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    margin-top: 50px;
+
+}
+header{
+    color:rgb(0, 105, 105) ;
+}
+nav{
+    color:lightslategray ;
+}
+a{
+    color:lightslategray;
+}
+h2{
+    color:white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+}
+
+h3{
+    color:white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+}
+card{
+    background-color: beige;
+}
+p{
+    color: azure;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+input{
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+textarea{
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    height: 50px;
+}
+button{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: blue;
+}
